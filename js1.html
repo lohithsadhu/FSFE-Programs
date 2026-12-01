@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+    <html>
+    <head>
+        <title>JavaScript Introduction</title>
+    </head>
+    <body>
+        <h2>My First Page</h2>
+        <script>
+        document.write("Hello, JavaScript!");
+        let int a = 10;
+        let String b = "Hello";
+        let boolean c = true;
+        let float d = 3.14;
+        let array e = [1, 2, 3, 4, 5];
+        let object f = {name: "John", age: 30, city: "New York"};
+        let null g = null;
+        let undefined h = undefined;
+        let symbol i = Symbol("symbol");
+        let bigint j = 9007199254740991n;
+        let function k = function() { return "Hello, World!"; };
+        let class l = class { constructor(name) { this.name = name; } };
+        let promise m = new Promise((resolve, reject) => { resolve("Promise resolved!"); });
+        let regex n = /ab+c/;
+        let date o = new Date();
+        let map p = new Map();
+        let set q = new Set();
+        let weakMap r = new WeakMap();
+        let weakSet s = new WeakSet();
+        let generator t = function* () { yield 1; yield 2; yield 3; };
+        let asyncFunction u = async function() { return "Async function!"; };
+        let iterator v = t();
+        let arrayBuffer w = new ArrayBuffer(16);
+        let dataView x = new DataView(w);
+        let typedArray y = new Int8Array(w);
+        let proxy z = new Proxy({}, { get: function(target, prop) { return prop; } });
+        let reflect aa = Reflect;
+        let math ab = Math;
+        let json ac = JSON;
+        let console ad = console;
+        let globalThis ae = globalThis;
+        let eval af = eval;
+        let isNaN ag = isNaN;
+        let isFinite ah = isFinite;
+        let parseInt ai = parseInt;
+        let parseFloat aj = parseFloat;
+        let encodeURIComponent ak = encodeURIComponent;
+        let decodeURIComponent al = decodeURIComponent;
+        let encodeURI am = encodeURI;
+        let decodeURI an = decodeURI;
+        let escape ao = escape;
+        let unescape ap = unescape;
+        let setTimeout aq = setTimeout;
+
+        document.write("<br>Value of a: " + a);
+        document.write("<br>Value of b: " + b);
+        document.write("<br>Value of c: " + c);
+        document.write("<br>Value of d: " + d);
+        document.write("<br>Value of e: " + e);
+        document.write("<br>Value of f: " + JSON.stringify(f));
+        document.write("<br>Value of g: " + g);
+        document.write("<br>Value of h: " + h);
+        document.write("<br>Value of i: " + i.toString());
+        document.write("<br>Value of j: " + j);
+        
+        </script>
+    </body>
+</HTML>
