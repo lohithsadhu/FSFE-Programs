@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: lightblue;
+            padding: 10px;
+            font-size: 30px;
+        }
+        @media(min-width:786px){
+            .container{
+                background-color: lightgreen;
+                padding: 20px;
+            }
+        }
+        @media(min-width:1024px){
+            .container{
+                background-color: lightcoral;
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>This is a responsive design example. Resize the browser window to see the effect.</p>
+    </div>
+</body>
+</html>
